@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Yan Yi 33524378</string>
+    <string name="title_activity_login_screen">LoginScreen</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="title_activity_food_intake_questionnaire">FoodIntakeQuestionnaire</string>
+    <string name="title_activity_home_screen">HomeScreen</string>
+    <string name="title_activity_insights_screen">InsightsScreen</string>
+    <string name="title_activity_bottom_nav_bar">BottomNavBar</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="title_activity_settings_screen">SettingsScreen</string>
+    <string name="prompt_placeholder">Ask me about nutrition, meals, or health tips...</string>
+    <string name="results_placeholder">Your nutrition advice will appear here.</string>
+</resources>
